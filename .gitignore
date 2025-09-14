@@ -1,0 +1,37 @@
+﻿# Unreal Engine typical ignores
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.DS_Store
+Thumbs.db
+*.suo
+*.user
+*.userprefs
+*.opensdf
+*.sdf
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+*.log
+*.ldf
+*.mdf
+*.pdb
+*.obj
+*.ipdb
+*.iobj
+*.tmp
+*.cache
+*.ide
+*.iml
+.idea/
+.vscode/
+# Build artifacts
+*.target
+*.version
+Build/*/*.cs
+# Packaged builds
+Saved/Cooked/
+# Large local assets (optional to ignore)
+# Content/*
